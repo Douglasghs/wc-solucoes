@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WC Soluções - Sistema sob medida para o varejo</title>
+<meta name="description" content="Caixa, estoque, entregas, financeiro e uma IA que atende e vende no WhatsApp. Um sistema só, feito sob medida para quem vende de verdade.">
+<meta name="theme-color" content="#0B0B10">
+<meta property="og:title" content="WC Soluções - Um sistema só">
+<meta property="og:description" content="Caixa, estoque, entregas, financeiro e uma IA que atende e vende no WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="assets/videos/sobre-a-wc.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/logo/icone.svg">
+<link rel="apple-touch-icon" href="assets/logo/png/icone.png">
+<link rel="preload" href="assets/fontes/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio"><picture><source media="(max-width:480px)" srcset="assets/logo/simbolo-fundo-escuro.svg"><img src="assets/logo/logo-fundo-escuro.svg" alt="WC Soluções, início"></picture></a>
+  <nav aria-label="Principal">
+    <a href="#sistema">O sistema</a>
+    <a href="#videos">Vídeos</a>
+  </nav>
+  <a class="btn btn-azul btn-p" href="#contato" data-zap>Agendar demonstração</a>
+</header>
+
+<main id="conteudo">
+
+<section class="hero tinta" id="inicio">
+  <h1 class="slam" aria-label="Um sistema só."><span class="ln">UM</span> <span class="ln">SISTEMA</span> <span class="ln">SÓ<i class="ponto">.</i></span></h1>
+  <div class="hero-txt">
+    <p class="serif">feito sob medida para quem vende de verdade</p>
+    <p class="corpo">Caixa, estoque, entregas, financeiro e uma inteligência artificial que atende e vende no WhatsApp. Sem retrabalho e sem informação perdida.</p>
+    <div class="acoes">
+      <a class="btn btn-azul" href="#contato" data-zap>Agendar demonstração</a>
+      <a class="btn btn-linha" href="#videos">Ver em vídeo</a>
+    </div>
+  </div>
+  <canvas id="cubos" aria-hidden="true"></canvas>
+</section>
+
+<section class="venda creme">
+  <div class="venda-txt">
+    <h2 class="slam">Venda mais</h2>
+    <p class="serif">o pedido, o Pix e a nota no automático</p>
+    <p class="corpo">O Pix só vale quando o dinheiro cai na conta. Aí a venda fecha, a nota sai e o pedido vai para a separação. O golpe do comprovante falso acaba aqui.</p>
+  </div>
+  <div class="palco">
+    <div class="cartao">
+      <div class="c-topo"><span class="c-zap" aria-hidden="true"></span><div><b>Fernanda Lima</b><span>WhatsApp · Loja Centro</span></div><span class="c-tag">Pedido #2381</span></div>
+      <dl>
+        <div><dt>2x Kit 3 Potes Herméticos</dt><dd>R$ 99,80</dd></div>
+        <div><dt>1x Faqueiro Inox 24 Peças</dt><dd>R$ 89,90</dd></div>
+        <div><dt>1x Escorredor de Louça Inox</dt><dd>R$ 119,90</dd></div>
+        <div class="c-total"><dt>Total no Pix</dt><dd>R$ 309,60</dd></div>
+      </dl>
+      <div class="c-barra" aria-hidden="true"><i></i></div>
+      <button class="btn c-btn" id="pix" type="button">Gerar Pix</button>
+    </div>
+    <div class="aviso" role="status" id="aviso"></div>
+    <p class="nota">Exemplo com dados fictícios. Aperte o botão.</p>
+  </div>
+</section>
+
+<section class="ia azul">
+  <div class="fone">
+    <div class="f-topo"><span class="f-av" aria-hidden="true"></span><div><b>Cliente · WhatsApp</b><span>online</span></div></div>
+    <div class="f-corpo" id="chat">
+      <p class="b cli">Oi, tem geladeira frost free?</p>
+      <p class="b loja"><b>Assistente</b>Tenho sim! Separei 3 modelos de geladeira frost free com estoque na loja mais perto de você.</p>
+      <p class="b cli">Quero a primeira. Já fiz o Pix, olha o comprovante.</p>
+      <p class="b loja"><b>Assistente</b>Ainda não caiu no banco. Assim que cair, eu libero o seu pedido.</p>
+    </div>
+  </div>
+  <div class="ia-txt">
+    <h2 class="slam">A loja que nunca fecha</h2>
+    <p class="serif">uma IA que vende por você, dia e noite</p>
+    <ul class="regras">
+      <li>Entende áudio, foto e erro de digitação.</li>
+      <li>Busca no estoque, manda foto, preço e parcelas.</li>
+      <li>Não inventa desconto nem promete prazo.</li>
+      <li>Passa para a sua equipe com o resumo da conversa.</li>
+    </ul>
+    <p class="crono"><strong class="slam">14<small>s</small></strong><span>é a resposta mediana da IA no WhatsApp de uma rede com 11 lojas</span></p>
+  </div>
+</section>
+
+<section class="modulos tinta" id="sistema">
+  <h2 class="serif">se a sua operação precisa, a gente constrói</h2>
+  <ul>
+    <li><h3 class="slam">Caixa</h3><p>Pix, cartão, boleto e carnê na mesma venda. Desconto com limite, aprovado pelo celular. Nota fiscal automática.</p></li>
+    <li><h3 class="slam">Estoque</h3><p>Todas as lojas e depósitos numa tela. Transferência conferida no bip e inventário com a loja aberta.</p></li>
+    <li><h3 class="slam">Entregas</h3><p>A venda já gera a entrega. O cliente recebe e assina, e a foto fica guardada. Funciona mesmo sem sinal.</p></li>
+    <li><h3 class="slam">Financeiro</h3><p>Lucro real por loja e por canal de venda, já descontando o custo e a taxa da maquininha.</p></li>
+    <li><h3 class="slam">Metas</h3><p>Cada vendedor vê quanto falta no dia. O ranking chega no celular e a comissão fecha sozinha.</p></li>
+    <li><h3 class="slam">Clientes</h3><p>Histórico completo de compras e lista de quem sumiu, já dividida entre os vendedores.</p></li>
+    <li><h3 class="slam">Segurança</h3><p>Cada pessoa vê só o que pode, por loja e por função. Tudo é testado antes de chegar até você.</p></li>
+  </ul>
+  <p class="conecta"><span>Conectado com</span> <b>WhatsApp</b> <b>Instagram</b> <b>Mercado Livre</b> <b>Telegram</b> <b>Pix</b> <b>NF-e</b></p>
+</section>
+
+<section class="quem creme">
+  <h2 class="slam">Serve para você?</h2>
+  <dl>
+    <div><dt>Rede de lojas</dt><dd>O sistema completo, do caixa ao lucro de cada loja.</dd></div>
+    <div><dt>Distribuidora e atacado</dt><dd>Estoque do CD, separação no bip, entregas e financeiro.</dd></div>
+    <div><dt>Loja que vende online</dt><dd>Estoque único com o Mercado Livre e lucro por canal.</dd></div>
+    <div><dt>Clínica, oficina, assistência</dt><dd>Só o atendimento com IA: agenda, cobrança no Pix e lembretes.</dd></div>
+  </dl>
+</section>
+
+<section class="videos tinta" id="videos">
+  <h2 class="slam">Veja em um minuto</h2>
+  <div class="v-grade">
+    <figure class="v-maior"><video controls preload="none" playsinline poster="assets/videos/sobre-a-wc.jpg" src="assets/videos/sobre-a-wc.mp4" aria-label="Vídeo: quem é a WC Soluções"></video><figcaption>Quem é a WC</figcaption></figure>
+    <figure><video controls preload="none" playsinline poster="assets/videos/habilidades.jpg" src="assets/videos/habilidades.mp4" aria-label="Vídeo: o que a WC faz"></video><figcaption>O que a gente faz</figcaption></figure>
+    <figure><video controls preload="none" playsinline poster="assets/videos/case.jpg" src="assets/videos/case.mp4" aria-label="Vídeo: case da rede varejista"></video><figcaption>O case das 11 lojas</figcaption></figure>
+  </div>
+</section>
+
+<section class="fim azul" id="contato">
+  <h2 class="slam">Fale com a gente<i class="ponto">.</i></h2>
+  <p class="serif">veja o sistema funcionando na sua loja</p>
+  <a class="btn btn-branco" href="#contato" data-zap>Agendar demonstração no WhatsApp</a>
+</section>
+
+</main>
+
+<footer class="tinta rodape">
+  <img src="assets/logo/logo-fundo-escuro.svg" alt="WC Soluções" loading="lazy">
+  <span>Sistemas sob medida · 2026</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
